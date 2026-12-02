@@ -4,13 +4,17 @@
     <type fullname="BaseTower" preserve="all" />
     <type fullname="BattleView" preserve="all" />
     <type fullname="BossSlimeData" preserve="all" />
+    <type fullname="BossWarningView" preserve="all" />
     <type fullname="CurrencyView" preserve="all" />
     <type fullname="DamageTextView" preserve="all" />
     <type fullname="EnergyTimerView" preserve="all" />
     <type fullname="EpicToonFX.ETFXRotation" preserve="all" />
+    <type fullname="FadeInOut" preserve="all" />
     <type fullname="GameConfig" preserve="all" />
     <type fullname="GameMap" preserve="all" />
+    <type fullname="GameplayHudView" preserve="all" />
     <type fullname="GameResultPopup" preserve="all" />
+    <type fullname="GameToastView" preserve="all" />
     <type fullname="GradeBadge" preserve="all" />
     <type fullname="GradeStyle" preserve="all" />
     <type fullname="GridMapData" preserve="all" />
@@ -18,6 +22,7 @@
     <type fullname="Hovl.HS_SwordMeshTrail" preserve="all" />
     <type fullname="Hovl.HS_SwordTrailAnimationEvents" preserve="all" />
     <type fullname="Hovl.HS_SwordTrailPreset" preserve="all" />
+    <type fullname="HudProfileView" preserve="all" />
     <type fullname="HunterCard" preserve="all" />
     <type fullname="HunterCardGachaConfig" preserve="all" />
     <type fullname="HunterCardGachaPackView" preserve="all" />
@@ -28,6 +33,7 @@
     <type fullname="HunterDetailPopup" preserve="all" />
     <type fullname="ItemCatalog" preserve="all" />
     <type fullname="LobbyHeader" preserve="all" />
+    <type fullname="LobbyProfileView" preserve="all" />
     <type fullname="LobbyTabs" preserve="all" />
     <type fullname="MapPath" preserve="all" />
     <type fullname="MapZone" preserve="all" />
@@ -45,6 +51,8 @@
     <type fullname="SlimeData" preserve="all" />
     <type fullname="SortButton" preserve="all" />
     <type fullname="StageData" preserve="all" />
+    <type fullname="TopHudView" preserve="all" />
+    <type fullname="TowerActionView" preserve="all" />
     <type fullname="TowerAnimationEventListener" preserve="all" />
     <type fullname="TowerAnimator" preserve="all" />
     <type fullname="TowerCatalog" preserve="all" />
@@ -130,6 +138,9 @@
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
     <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.UI.Button" preserve="all" />
     <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
@@ -138,14 +149,17 @@
     <type fullname="UnityEngine.UI.Image" preserve="all" />
     <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
     <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
     <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
     <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
     <type fullname="UnityEngine.UI.Shadow" preserve="all" />
     <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
     <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
