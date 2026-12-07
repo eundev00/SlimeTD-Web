@@ -3,38 +3,35 @@
     <type fullname="BaseSlime" preserve="all" />
     <type fullname="BaseTower" preserve="all" />
     <type fullname="BattleView" preserve="all" />
-    <type fullname="BossSlimeData" preserve="all" />
     <type fullname="BossWarningView" preserve="all" />
     <type fullname="CurrencyView" preserve="all" />
     <type fullname="DamageTextView" preserve="all" />
     <type fullname="EnergyTimerView" preserve="all" />
     <type fullname="EpicToonFX.ETFXRotation" preserve="all" />
     <type fullname="FadeInOut" preserve="all" />
-    <type fullname="GameConfig" preserve="all" />
     <type fullname="GameMap" preserve="all" />
     <type fullname="GameplayHudView" preserve="all" />
     <type fullname="GameResultPopup" preserve="all" />
     <type fullname="GameToastView" preserve="all" />
     <type fullname="GradeBadge" preserve="all" />
     <type fullname="GradeStyle" preserve="all" />
-    <type fullname="GridMapData" preserve="all" />
-    <type fullname="GridMapReference" preserve="all" />
     <type fullname="Hovl.HS_SwordMeshTrail" preserve="all" />
     <type fullname="Hovl.HS_SwordTrailAnimationEvents" preserve="all" />
     <type fullname="Hovl.HS_SwordTrailPreset" preserve="all" />
     <type fullname="HudProfileView" preserve="all" />
     <type fullname="HunterCard" preserve="all" />
-    <type fullname="HunterCardGachaConfig" preserve="all" />
     <type fullname="HunterCardGachaPackView" preserve="all" />
     <type fullname="HunterCardGachaPopup" preserve="all" />
+    <type fullname="HunterCardResultItem" preserve="all" />
+    <type fullname="HunterCardResultPopup" preserve="all" />
     <type fullname="HunterCardRevealCardView" preserve="all" />
     <type fullname="HunterCardRevealPopup" preserve="all" />
     <type fullname="HunterCardView" preserve="all" />
     <type fullname="HunterDetailPopup" preserve="all" />
     <type fullname="HunterGainFloatSpawner" preserve="all" />
+    <type fullname="HunterLevelGauge" preserve="all" />
     <type fullname="InGameGainFloat" preserve="all" />
     <type fullname="InGameGainView" preserve="all" />
-    <type fullname="ItemCatalog" preserve="all" />
     <type fullname="LobbyHeader" preserve="all" />
     <type fullname="LobbyProfileView" preserve="all" />
     <type fullname="LobbyTabs" preserve="all" />
@@ -45,35 +42,24 @@
     <type fullname="ProjectileLauncher" preserve="all" />
     <type fullname="RewardItemView" preserve="all" />
     <type fullname="ServerConfig" preserve="all" />
-    <type fullname="SkillCatalog" preserve="all" />
     <type fullname="SkillSlotGroup" preserve="all" />
     <type fullname="SkillSlotItem" preserve="all" />
     <type fullname="SkillTooltip" preserve="all" />
     <type fullname="SkillTooltipStageView" preserve="all" />
     <type fullname="SlimeAnimation" preserve="all" />
-    <type fullname="SlimeData" preserve="all" />
     <type fullname="SlimeVfx" preserve="all" />
     <type fullname="SortButton" preserve="all" />
-    <type fullname="StageData" preserve="all" />
     <type fullname="TopHudView" preserve="all" />
     <type fullname="TowerActionView" preserve="all" />
     <type fullname="TowerAnimationEventListener" preserve="all" />
     <type fullname="TowerAnimator" preserve="all" />
-    <type fullname="TowerCatalog" preserve="all" />
-    <type fullname="TowerData" preserve="all" />
     <type fullname="TowerRangeIndicator" preserve="all" />
     <type fullname="TowerVfxAnchors" preserve="all" />
     <type fullname="WaveScrollView" preserve="all" />
     <type fullname="GradeStyle/GradeColors" preserve="nothing" serialized="true" />
+    <type fullname="GridMapData" preserve="nothing" serialized="true" />
     <type fullname="Hovl.HS_SwordTrailPreset/MaterialLayer" preserve="nothing" serialized="true" />
-    <type fullname="HunterCardGachaPack" preserve="nothing" serialized="true" />
-    <type fullname="ItemEntry" preserve="nothing" serialized="true" />
-    <type fullname="LevelUpCostRule" preserve="nothing" serialized="true" />
     <type fullname="LobbyTabs/Tab" preserve="nothing" serialized="true" />
-    <type fullname="SkillEffectEntry" preserve="nothing" serialized="true" />
-    <type fullname="StageWave" preserve="nothing" serialized="true" />
-    <type fullname="StageWaveGroup" preserve="nothing" serialized="true" />
-    <type fullname="TowerSkillData" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
@@ -146,6 +132,7 @@
     <type fullname="UnityEngine.Font" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
     <type fullname="UnityEngine.UI.Button" preserve="all" />
     <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
     <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
