@@ -46,6 +46,7 @@
     <type fullname="SkillSlotItem" preserve="all" />
     <type fullname="SkillTooltip" preserve="all" />
     <type fullname="SkillTooltipStageView" preserve="all" />
+    <type fullname="SkillVisual" preserve="all" />
     <type fullname="SlimeAnimation" preserve="all" />
     <type fullname="SlimeVfx" preserve="all" />
     <type fullname="SortButton" preserve="all" />
