@@ -54,7 +54,6 @@
     <type fullname="TowerAnimator" preserve="all" />
     <type fullname="TowerRangeIndicator" preserve="all" />
     <type fullname="TowerVfxAnchors" preserve="all" />
-    <type fullname="WaveScrollView" preserve="all" />
     <type fullname="GradeStyle/GradeColors" preserve="nothing" serialized="true" />
     <type fullname="GridMapData" preserve="nothing" serialized="true" />
   </assembly>
