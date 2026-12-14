@@ -30,6 +30,7 @@
     <type fullname="InGameGainFloat" preserve="all" />
     <type fullname="InGameGainView" preserve="all" />
     <type fullname="LoadingScreenView" preserve="all" />
+    <type fullname="LobbyCloudDrift" preserve="all" />
     <type fullname="LobbyHeader" preserve="all" />
     <type fullname="LobbyProfileView" preserve="all" />
     <type fullname="MapPath" preserve="all" />
@@ -48,14 +49,21 @@
     <type fullname="SlimeAnimation" preserve="all" />
     <type fullname="SlimeVfx" preserve="all" />
     <type fullname="SortButton" preserve="all" />
+    <type fullname="StageIconSlot" preserve="all" />
+    <type fullname="SuperScrollView.LoopListView2" preserve="all" />
+    <type fullname="SuperScrollView.LoopListViewItem2" preserve="all" />
     <type fullname="TopHudView" preserve="all" />
     <type fullname="TowerActionView" preserve="all" />
     <type fullname="TowerAnimationEventListener" preserve="all" />
     <type fullname="TowerAnimator" preserve="all" />
     <type fullname="TowerRangeIndicator" preserve="all" />
     <type fullname="TowerVfxAnchors" preserve="all" />
+    <type fullname="WorldMapPopup" preserve="all" />
+    <type fullname="WorldMapStageItem" preserve="all" />
     <type fullname="GradeStyle/GradeColors" preserve="nothing" serialized="true" />
     <type fullname="GridMapData" preserve="nothing" serialized="true" />
+    <type fullname="LobbyCloudDrift/Cloud" preserve="nothing" serialized="true" />
+    <type fullname="SuperScrollView.ItemPrefabConfData" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
@@ -145,6 +153,7 @@
     <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
     <type fullname="UnityEngine.UI.Mask" preserve="all" />
     <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
     <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
     <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
     <type fullname="UnityEngine.UI.Shadow" preserve="all" />
