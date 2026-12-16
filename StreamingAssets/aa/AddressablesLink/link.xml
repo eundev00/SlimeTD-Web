@@ -3,6 +3,7 @@
     <type fullname="BaseSlime" preserve="all" />
     <type fullname="BaseTower" preserve="all" />
     <type fullname="BattleView" preserve="all" />
+    <type fullname="BobMotion" preserve="all" />
     <type fullname="BossWarningView" preserve="all" />
     <type fullname="CurrencyView" preserve="all" />
     <type fullname="DamageTextView" preserve="all" />
@@ -48,6 +49,7 @@
     <type fullname="SkillVisual" preserve="all" />
     <type fullname="SlimeAnimation" preserve="all" />
     <type fullname="SlimeVfx" preserve="all" />
+    <type fullname="SlimeVisibleBox" preserve="all" />
     <type fullname="SortButton" preserve="all" />
     <type fullname="StageIconSlot" preserve="all" />
     <type fullname="SuperScrollView.LoopListView2" preserve="all" />
