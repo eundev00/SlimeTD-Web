@@ -1,12 +1,14 @@
 <linker>
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="BaseSlime" preserve="all" />
-    <type fullname="BaseTower" preserve="all" />
+    <type fullname="AttackVisual" preserve="all" />
     <type fullname="BattleView" preserve="all" />
     <type fullname="BobMotion" preserve="all" />
     <type fullname="BossWarningView" preserve="all" />
     <type fullname="CurrencyView" preserve="all" />
     <type fullname="DamageTextView" preserve="all" />
+    <type fullname="Enemy" preserve="all" />
+    <type fullname="EnemyVfx" preserve="all" />
+    <type fullname="EnemyVisibleBox" preserve="all" />
     <type fullname="EnergyTimerView" preserve="all" />
     <type fullname="EpicToonFX.ETFXRotation" preserve="all" />
     <type fullname="FadeInOut" preserve="all" />
@@ -17,17 +19,6 @@
     <type fullname="GradeBadge" preserve="all" />
     <type fullname="GradeStyle" preserve="all" />
     <type fullname="HudProfileView" preserve="all" />
-    <type fullname="HunterCard" preserve="all" />
-    <type fullname="HunterCardGachaPackView" preserve="all" />
-    <type fullname="HunterCardGachaPopup" preserve="all" />
-    <type fullname="HunterCardPopup" preserve="all" />
-    <type fullname="HunterCardResultItem" preserve="all" />
-    <type fullname="HunterCardResultPopup" preserve="all" />
-    <type fullname="HunterCardRevealCardView" preserve="all" />
-    <type fullname="HunterCardRevealPopup" preserve="all" />
-    <type fullname="HunterDetailPopup" preserve="all" />
-    <type fullname="HunterGainFloatSpawner" preserve="all" />
-    <type fullname="HunterLevelGauge" preserve="all" />
     <type fullname="InGameGainFloat" preserve="all" />
     <type fullname="InGameGainView" preserve="all" />
     <type fullname="LoadingScreenView" preserve="all" />
@@ -42,24 +33,23 @@
     <type fullname="ProjectileLauncher" preserve="all" />
     <type fullname="RewardItemView" preserve="all" />
     <type fullname="ServerConfig" preserve="all" />
-    <type fullname="SkillSlotGroup" preserve="all" />
     <type fullname="SkillSlotItem" preserve="all" />
     <type fullname="SkillTooltip" preserve="all" />
     <type fullname="SkillTooltipStageView" preserve="all" />
     <type fullname="SkillVisual" preserve="all" />
-    <type fullname="SlimeAnimation" preserve="all" />
-    <type fullname="SlimeVfx" preserve="all" />
-    <type fullname="SlimeVisibleBox" preserve="all" />
     <type fullname="SortButton" preserve="all" />
     <type fullname="StageIconSlot" preserve="all" />
     <type fullname="SuperScrollView.LoopListView2" preserve="all" />
     <type fullname="SuperScrollView.LoopListViewItem2" preserve="all" />
     <type fullname="TopHudView" preserve="all" />
-    <type fullname="TowerActionView" preserve="all" />
-    <type fullname="TowerAnimationEventListener" preserve="all" />
-    <type fullname="TowerAnimator" preserve="all" />
-    <type fullname="TowerRangeIndicator" preserve="all" />
-    <type fullname="TowerVfxAnchors" preserve="all" />
+    <type fullname="Unit" preserve="all" />
+    <type fullname="UnitActionView" preserve="all" />
+    <type fullname="UnitAnimationEventListener" preserve="all" />
+    <type fullname="UnitAnimator" preserve="all" />
+    <type fullname="UnitGainFloatSpawner" preserve="all" />
+    <type fullname="UnitIndicator" preserve="all" />
+    <type fullname="UnitListItem" preserve="all" />
+    <type fullname="UnitListPopup" preserve="all" />
     <type fullname="WorldMapPopup" preserve="all" />
     <type fullname="WorldMapStageItem" preserve="all" />
     <type fullname="GradeStyle/GradeColors" preserve="nothing" serialized="true" />
@@ -69,6 +59,9 @@
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
@@ -118,7 +111,6 @@
     <type fullname="UnityEngine.Mesh" preserve="all" />
     <type fullname="UnityEngine.MeshFilter" preserve="all" />
     <type fullname="UnityEngine.MeshRenderer" preserve="all" />
-    <type fullname="UnityEngine.MonoBehaviour" preserve="all" />
     <type fullname="UnityEngine.Object" preserve="all" />
     <type fullname="UnityEngine.RectTransform" preserve="all" />
     <type fullname="UnityEngine.Shader" preserve="all" />
@@ -130,6 +122,7 @@
     <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
     <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.ParticleSystem" preserve="all" />
@@ -137,6 +130,7 @@
   </assembly>
   <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
     <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
@@ -144,7 +138,6 @@
     <type fullname="UnityEngine.Font" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
     <type fullname="UnityEngine.UI.Button" preserve="all" />
     <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
     <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
